@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Replace the title with your desired title -->
+    <title>MacBook Scroll Demo</title>
+    <meta name="description" content="Interactive MacBook scroll animation demo built with React and Framer Motion">
+    <meta name="keywords" content="macbook, scroll, animation, react, framer motion, demo">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="MacBook Scroll Demo">
+    <meta property="og:description" content="Interactive MacBook scroll animation demo built with React and Framer Motion">
+    
+    <!-- Twitter -->
+    <meta name="twitter:title" content="MacBook Scroll Demo">
+    <meta name="twitter:description" content="Interactive MacBook scroll animation demo built with React and Framer Motion">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <script src="https://unpkg.com/framer-motion@11.0.8/dist/framer-motion.js"></script>
+
+    <!-- Predefined Tailwind CSS, use it as needed, or update base on your -->
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #000000;
+            --background-color: #1a1a1a;
+            --text-color: #ffffff;
+        }
+        
+        .dark {
+            --primary-color: #ffffff;
+            --background-color: #0a0a0a;
+            --text-color: #ffffff;
+        }
+    }
+
+    @layer base {
+        /* Add or override base styles for HTML elements (e.g., body, h1, p) */
+    }
+
+    @layer components {
+        /* Create custom component classes (e.g., buttons, cards, modals) */
+    }
+
+    @layer utilities {
+        /* Define custom utility classes (e.g., .text-shadow, .skew-10) */
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="utils/cn.js"></script>
+    <script type="text/babel" src="components/Icons.js"></script>
+    <script type="text/babel" src="components/Keypad.js"></script>
+    <script type="text/babel" src="components/MacbookScroll.js"></script>
+    <script type="text/babel" src="components/MacbookScrollDemo.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
